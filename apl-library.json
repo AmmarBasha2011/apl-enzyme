@@ -1,0 +1,20 @@
+{
+  "name": "enzyme",
+  "package": "enzyme",
+  "version": "1.0.0",
+  "title": "مكتبة enzyme للغة APL",
+  "description": "مكتبة enzyme للغة APL. كلمات عربية للغة APL تلف حزمة enzyme.",
+  "entry": "enzyme_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "enzyme"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "enzyme"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-enzyme"
+}
